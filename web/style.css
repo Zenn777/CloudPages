@@ -1,0 +1,125 @@
+/* Configurações globais e fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* Imagem de fundo */
+    background: url('img.jpg') no-repeat center center/cover;
+}
+
+h2 {
+    padding-left: 25%;
+    padding-bottom: 20px;
+    font-size: 30px;
+    color: #8dfff2;
+}
+
+/* Agrupa label + input na mesma linha */
+.login-form label {
+    display: inline-block;
+    width: 200px; /* largura fixa para alinhar os labels */
+    text-align: right;
+    margin-right: 15px;
+    padding-left: 0; /* remove padding antigo */
+}
+
+.login-form input:not([type="submit"]):not([type="button"]):not([type="radio"]) {
+    width: 50%;
+    padding: 10px;
+    margin: 5px 0;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.15);
+    color: #e7fffc;
+    font-size: 14px;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    transition: all 0.3s ease;
+    display: inline-block; /* mantém lado a lado com o label */
+    vertical-align: middle;
+}
+
+
+/* CONTAINER PRINCIPAL */
+.login-container {
+    background: rgba(238, 230, 230, 0.1);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    padding: 20px 130px;
+    width: 90%; 
+    max-width: 950px;
+    color: #e7fffc;
+    transform: scale(1.2);
+    transform-origin: center center; /* centraliza o zoom */
+}
+
+
+/* 2. ESTILIZAÇÃO DOS BOTÕES */
+
+.grupo_botao {
+    padding-left: 80px;
+}
+
+
+.login-form button {
+    width: auto;
+    padding: 10px 20px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    /* Estilo Glassmorphism para botões */
+    background: rgba(3, 169, 244, 0.7); /* Cor base: Azul */
+    color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    text-transform: uppercase;
+}
+
+.login-form button:hover {
+    background: rgba(3, 169, 244, 0.9);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+
+/* 3. Estilização dos Inputs*/
+.login-form input:not([type="submit"]):not([type="button"]):not([type="radio"]) {
+    width: 50%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.3); /* Borda sutil de vidro */
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.15); /* Fundo semi-transparente */
+    color: #e7fffc;
+    font-size: 14px;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    transition: all 0.3s ease;
+}
+
+.login-form input::placeholder {
+    color: rgba(231, 255, 252, 0.7); /* Placeholders mais claros */
+}
+
+.login-form input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0 0 10px rgba(3, 169, 244, 0.5); /* Sombra azul no foco */
+}
+
